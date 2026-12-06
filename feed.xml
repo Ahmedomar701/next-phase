@@ -47,48 +47,97 @@ Microsoft                      $30B+           15 %</pre>
       <link>https://ahmedomar701.github.io/next-phase/writing/the-autonomous-era/</link>
       <guid isPermaLink="true">https://ahmedomar701.github.io/next-phase/writing/the-autonomous-era/</guid>
       <pubDate>Fri, 20 Feb 2026 12:00:00 GMT</pubDate>
-      <description>We keep saying &quot;autonomous&quot; without saying what it means. Here is the definition I am working from, the three things standing in the way, and the long game: what everything we are building today adds up to.</description>
+      <description>We keep saying &quot;autonomous&quot; without saying what it means. Here is the definition I am working from, the three things standing in the way, and what happens to the market once systems are autonomous.</description>
       <category>autonomy</category>
       <category>agents</category>
       <category>healthcare</category>
-      <content:encoded><![CDATA[<p>We’ve been talking about this for quite a while — we keep saying “autonomous, autonomous, autonomous” — but what do we mean by autonomous, and how does it even work?</p>
-<p>The best thing that happened over the past three years was the launch of <strong>agents</strong>. Not because they’re a nicer chatbot, or a more intelligent one, but because they worked <strong>autonomously</strong> — stitching over fifty tools, libraries, and platforms into one system. It made it feel magical.</p>
-<p>An agent can go and read my Twitter, save my tone of voice into a simple markdown file, and schedule a post autonomously. It doesn’t stop there — it can do this all over again, every time, every day.</p>
+      <content:encoded><![CDATA[<p>We’ve been talking about this for quite a while. We keep saying “autonomous, autonomous, autonomous”, but what do we mean by autonomous, and how does it even work?</p>
+<p>The best thing that happened over the past three years was the launch of <strong>agents</strong>. Not because they’re a nicer chatbot, or a more intelligent one, but because they worked <strong>autonomously</strong>, stitching over fifty tools, libraries, and platforms into one system. It made it feel magical.</p>
+<p>An agent can go and read my Twitter, save my tone of voice into a simple markdown file, and schedule a post autonomously. It doesn’t stop there. It can do this all over again, every time, every day.</p>
 <blockquote>
 <p>This is what we mean by autonomous: an agent that sits on the doctor’s EHR, keeps a pulse and checks every few hours for any changes, then autonomously takes the next best action, the next best decision, without any human interaction.</p>
 </blockquote>
 <h2 id="the-hard-truth">The hard truth</h2>
 <p>Before talking about how we have to move to building autonomous agents as fast as we can, I want to acknowledge the <strong>top three challenges</strong> in healthcare today:</p>
 <ol>
-<li><strong>Legacy systems are gatekeeping what agents can do</strong> — and patching AI on top instead of building around it.</li>
-<li><strong>Hospitals are left lacking intelligence</strong> — siloed, with systems that don’t talk to each other.</li>
-<li><strong>Adoption slows down</strong> — the speed of everything that follows drops with it.</li>
+<li><strong>Legacy systems are gatekeeping what agents can do</strong>, and patching AI on top.</li>
+<li><strong>That leaves hospitals lacking intelligence</strong>, siloed, and not talking to each other.</li>
+<li><strong>And that slows adoption down.</strong></li>
 </ol>
-<p>This is not something you fix in a few weeks. It’s long-term work, and we’re taking it seriously. One hundred percent.</p>
+<p>None of this gets fixed in a few weeks. We’re taking it seriously. One hundred percent.</p>
 <h2 id="the-long-game">The long game</h2>
-<p>In order for us to move to the next phase, we’re committing for the long haul: to integrating deeply with the systems clinicians already use, and to moving the platform from where it is to where it has to be.</p>
-<p>Everything we’re building today is the foundation for three things:</p>
+<p>To move to the next phase we have to think long term. That means integration, and moving the platform from where it is to where it has to be.</p>
+<p>Everything we’re building today, and all the data that comes with it, gives us three things:</p>
 <ol>
-<li><strong>We can capitalize on it.</strong> Every integration, every workflow, every agent we ship today keeps paying off. It compounds.</li>
-<li><strong>We can use the data.</strong> Once systems are truly integrated, they stop being silos and start to understand the patterns.</li>
-<li><strong>We can do a lot more with those patterns.</strong> Knowing the best drug, the best diagnosis, and the best information for each and every patient on the planet.</li>
+<li>We can capitalize on it.</li>
+<li>We can use the data.</li>
+<li>We can do a lot more once we know the patterns: the best drug, the best diagnosis, and the best information for each and every patient on the planet.</li>
 </ol>
-<p>Those patterns are what will revolutionize drug discovery, patient diagnosis, and the prediction models that could end today’s healthcare struggles.</p>
-<p>Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, <code>$20</code> billion of technology that still breaks on clinicians every month, but to build a <strong>revolutionary platform that humans can rely on completely.</strong></p>
+<p>Integrated systems understand the patterns. I think those patterns will revolutionize drug discovery, patient diagnosis, and the prediction models that could end today’s healthcare struggles.</p>
+<p>We need to push as hard as we can. The goal isn’t to look like a larger enterprise company such as Athena or Cerner, <code>$20</code> billion of technology that still breaks on clinicians every month. The goal is a <strong>revolutionary platform that humans can rely on completely.</strong></p>
 <p>Yes, I mean it. <strong>Minutes instead of months for time to diagnosis, and <code>99.999%</code> accuracy in diagnosis and clinical actions.</strong></p>
+<h2 id="what-happens-to-the-market">What happens to the market</h2>
+<p>Start with what we spend today.</p>
+<ul>
+<li>The US spent <code>$5.3</code> trillion on healthcare in 2024. That is <code>$15,474</code> per person, and <code>18%</code> of GDP.<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup></li>
+<li><code>$13,222</code> of that per-person number is personal health care, meaning the care itself.<sup class="footnote-ref"><a href="#fn1" id="fnref1:1">[1:1]</a></sup></li>
+<li>The world spent <code>$9.8</code> trillion in 2022.<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup></li>
+</ul>
+<p>Once systems are autonomous, that changes:</p>
+<ul>
+<li><strong>Patients</strong> can easily diagnose, run labs, and manage their health.</li>
+<li><strong>Clinicians</strong> get an agent on their EHR that takes the next best action without waiting for them.</li>
+<li><strong>Health systems</strong> get data that is interoperable and flows back to them in a form they can use. Then their systems take action on their own.</li>
+<li><strong>Efficiency</strong> goes up. All of this costs less to deliver, so more of it gets done.</li>
+</ul>
+<p>People already spend a lot more on their health than they used to.</p>
+<figure class="figure">
+<pre class="figure-body figure-frame">                                 per person
+1970, in 1970 dollars                $353
+1970, in 2024 dollars              $2,208
+2024                              $15,474
+2024, personal health care only   $13,222</pre>
+<figcaption><span class="figure-label">Fig. 1</span> US health spending per person, per year. Sources: CMS and Peterson-KFF.</figcaption>
+</figure>
+<p>That is <code>7×</code> more per person after inflation, in 54 years.<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup> And that was with humans doing all the work.</p>
+<p>I think autonomy takes it to <code>10×</code>. Here is how I get there. These are my assumptions. Change any of them.</p>
+<figure class="figure">
+<pre class="figure-body figure-frame">                                                        assumption
+more care per person   a few visits a year becomes continuous   × 10
+more to buy            diagnosis, labs, discovery, action       × 2
+lower price            autonomy makes it cheaper                ÷ 2
+net                                                             × 10</pre>
+<figcaption><span class="figure-label">Fig. 2</span> Where 10× comes from. Every multiplier is an assumption.</figcaption>
+</figure>
+<p>Now apply it to the market.</p>
+<figure class="figure">
+<pre class="figure-body figure-frame">           today     at 10×
+US         $5.3T      $53T
+world      $9.8T      $98T</pre>
+<figcaption><span class="figure-label">Fig. 3</span> Market size at 10×. Today’s numbers are from CMS (US, 2024) and WHO (world, 2022).</figcaption>
+</figure>
+<p>So I don’t think this is a <code>$5</code> trillion opportunity. I think it could be <code>$50</code> trillion in the US alone, or <code>$100</code> trillion worldwide, depending on the assumptions we build together.</p>
 <h2 id="the-autonomous-position">The autonomous position</h2>
 <blockquote>
 <p>“If you guys can do this for healthcare, this can truly disrupt the entire healthcare industry.”</p>
-<p><em>— Chief of Staff, after watching our intelligence layer run</em></p>
+<p><em>Chief of Staff, after watching our intelligence layer run</em></p>
 </blockquote>
-<p>We’re extremely lucky to be in this position today as a healthcare AI player. We’re in the <strong>best position</strong> because we don’t have the huge number of customers that would make us too slow to move — and we’re not too small either. We have customers who will literally try anything we tell them.</p>
+<p>We’re extremely lucky to be in this position today as a healthcare AI player. We’re in the <strong>best position</strong> because we don’t have the huge number of customers that would make us too slow to move, and we’re not too small either. We have customers who will literally try anything we tell them.</p>
 <p>This is the best time to build a <code>$20</code> billion company: agents for healthcare.</p>
 <p>Our focus will be on defining the <strong>core functions that all our agents perform</strong>, and on getting the team aligned on how agents safely collaborate and work autonomously for our customers.</p>
-<h2 id="one-human-one-doctor">One human, one doctor</h2>
-<p>It all goes back to one vision: <strong>one human, one doctor.</strong></p>
-<p>Every person on the planet with a doctor that knows them — their history, their patterns, the best next action for them — and never stops paying attention.</p>
-<p>That’s what autonomy is for. An agent that keeps a pulse on one patient is useful. Agents that keep a pulse on every patient, and learn from all of them, change what medicine is.</p>
+<p>All of it goes back to one vision: <strong>one human, one doctor.</strong></p>
 <p>It’s not going to be easy, but it’ll be <strong>hella fun.</strong></p>
+<hr class="footnotes-sep">
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>CMS, <a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet" target="_blank" rel="noopener noreferrer" class="external">National Health Expenditure fact sheet</a>, 2024 data. <a href="#fnref1" class="footnote-backref">↩︎</a> <a href="#fnref1:1" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>WHO, <a href="https://www.who.int/news/item/12-12-2024-new-who-report-reveals-governments-deprioritizing-health-spending" target="_blank" rel="noopener noreferrer" class="external">Global spending on health: Emerging from the pandemic</a>, 2024 report, 2022 data. <a href="#fnref2" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>Peterson-KFF Health System Tracker, <a href="https://www.healthsystemtracker.org/chart-collection/u-s-spending-healthcare-changed-time/" target="_blank" rel="noopener noreferrer" class="external">How has U.S. spending on healthcare changed over time?</a> <a href="#fnref3" class="footnote-backref">↩︎</a></p>
+</li>
+</ol>
+</section>
 ]]></content:encoded>
     </item>
     <item>
