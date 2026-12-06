@@ -30,6 +30,8 @@ We're making progress. But for the next `4–6` weeks, we're taking this serious
 
 In order for us to move to the next phase, we're committing for the long haul: to integrating deeply with the systems clinicians already use, and to moving the platform from where it is to where it has to be.
 
+Because once systems are truly integrated, they start to understand the patterns. And those patterns are what will revolutionize drug discovery, patient diagnosis, and the prediction models that could end today's healthcare struggles.
+
 ```figure Reliability target, expressed as permitted annual downtime.
                 availability    downtime / year
 today                99.95%     ≈ 4 h 23 min
