@@ -111,6 +111,8 @@ We're very lucky to be born in the post-agentic era. We never had to bolt agents
 
 The older players will say they can add agents too. Sure. That's the same patching the legacy systems are doing with AI.
 
+**Why does that matter?** Because the amount of work an agentic native product can do is completely different. It's on another level.
+
 ## The autonomous position
 
 > "If you guys can do this for healthcare, this can truly disrupt the entire healthcare industry."
