@@ -44,30 +44,50 @@ Yes, I mean it. **Minutes instead of months for time to diagnosis, and `99.999%`
 
 ## What happens to the market
 
-Today healthcare is about a `$1` trillion market. Once systems are autonomous, that changes:
+Start with what we spend today.
+
+- The US spent `$5.3` trillion on healthcare in 2024. That is `$15,474` per person, and `18%` of GDP.[^cms]
+- `$13,222` of that per-person number is personal health care, meaning the care itself.[^cms]
+- The world spent `$9.8` trillion in 2022.[^who]
+
+Once systems are autonomous, that changes:
 
 - **Patients** can easily diagnose, run labs, and manage their health.
 - **Clinicians** get an agent on their EHR that takes the next best action without waiting for them.
 - **Health systems** get data that is interoperable and flows back to them in a form they can use. Then their systems take action on their own.
 - **Efficiency** goes up. All of this costs less to deliver, so more of it gets done.
 
-So I don't think this is a `$1` trillion opportunity. I think it could be `$50` trillion or `$100` trillion, depending on the assumptions we build together. Here is the math with mine. Change any of them.
+People already spend a lot more on their health than they used to.
 
-```figure Market size once systems are autonomous. Every multiplier is an assumption.
-step                                           assumption    market
-today                                                          $1T
-reach      more people get care                    × 2         $2T
-frequency  more care per person                    × 10       $20T
-scope      diagnosis, labs, discovery, action      × 5       $100T
-price      autonomy makes it cheaper               ÷ 2        $50T
+```figure US health spending per person, per year. Sources: CMS and Peterson-KFF.
+                                 per person
+1970, in 1970 dollars                $353
+1970, in 2024 dollars              $2,208
+2024                              $15,474
+2024, personal health care only   $13,222
 ```
 
-1. **Reach, `2×`.** I assume autonomous care reaches twice as many people as care does today.
-2. **Frequency, `10×`.** Today you see a doctor a few times a year. An agent checks every few hours, so I assume ten times more care per person.
-3. **Scope, `5×`.** Diagnosis, labs, drug discovery, and systems that act on their own are things most people can't buy today. I assume that adds five times more.
-4. **Price, `÷2`.** I assume autonomy cuts the price of all of it in half.
+That is `7×` more per person after inflation, in 54 years.[^kff] And that was with humans doing all the work.
 
-That is `$50` trillion. If the price holds, it's `$100` trillion.
+I think autonomy takes it to `10×`. Here is how I get there. These are my assumptions. Change any of them.
+
+```figure Where 10× comes from. Every multiplier is an assumption.
+                                                        assumption
+more care per person   a few visits a year becomes continuous   × 10
+more to buy            diagnosis, labs, discovery, action       × 2
+lower price            autonomy makes it cheaper                ÷ 2
+net                                                             × 10
+```
+
+Now apply it to the market.
+
+```figure Market size at 10×. Today's numbers are from CMS (US, 2024) and WHO (world, 2022).
+           today     at 10×
+US         $5.3T      $53T
+world      $9.8T      $98T
+```
+
+So I don't think this is a `$5` trillion opportunity. I think it could be `$50` trillion in the US alone, or `$100` trillion worldwide, depending on the assumptions we build together.
 
 ## The autonomous position
 
@@ -84,3 +104,9 @@ Our focus will be on defining the **core functions that all our agents perform**
 All of it goes back to one vision: **one human, one doctor.**
 
 It's not going to be easy, but it'll be **hella fun.**
+
+[^cms]: CMS, [National Health Expenditure fact sheet](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet), 2024 data.
+
+[^who]: WHO, [Global spending on health: Emerging from the pandemic](https://www.who.int/news/item/12-12-2024-new-who-report-reveals-governments-deprioritizing-health-spending), 2024 report, 2022 data.
+
+[^kff]: Peterson-KFF Health System Tracker, [How has U.S. spending on healthcare changed over time?](https://www.healthsystemtracker.org/chart-collection/u-s-spending-healthcare-changed-time/)
