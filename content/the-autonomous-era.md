@@ -40,7 +40,7 @@ target             99.9999%     ≈ 32 s
 
 That is a `500×` reduction in tolerated failure.[^nines] This will be our **highest priority in the company.**
 
-Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, `$20` billion of technology that still breaks on clinicians every month, but to build a **revolutionary platform that clinicians can rely on completely.**
+Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, `$20` billion of technology that still breaks on clinicians every month, but to build a **revolutionary platform that humans can rely on completely.**
 
 Yes, I mean it. **One hundred percent uptime and stability.**
 
