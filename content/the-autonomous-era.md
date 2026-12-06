@@ -101,9 +101,15 @@ So I don't think this is a `$5` trillion opportunity. I think it could be `$50` 
 
 ## Agentic native
 
-There are a lot of AI native companies, and a lot of tech companies doing healthcare AI. After the agentic era there is a new kind: agentic native companies.
+Every healthcare company says it's an AI company now. I think there are really three kinds.
 
-We're very lucky to be born in the post-agentic era. It puts us on an agentic native architecture that moves extremely fast, stays nimble, and can handle 10 times more changes and efficiencies than legacy healthcare tech companies like Abridge, Ambience, Heidi, and all these six, seven, eight year old players.
+1. **Legacy companies.** They built their systems long before AI, and now they patch it on top.
+2. **AI native companies.** Abridge, Ambience, Heidi. They were built six, seven, eight years ago, before agents existed.
+3. **Agentic native companies.** Built after agents, around systems that act on their own.
+
+We're very lucky to be born in the post-agentic era. We never had to bolt agents onto a product designed for something else. That's why our architecture moves extremely fast, stays nimble, and can handle 10 times more change than theirs.
+
+The older players will say they can add agents too. Sure. That's the same patching the legacy systems are doing with AI.
 
 ## The autonomous position
 
