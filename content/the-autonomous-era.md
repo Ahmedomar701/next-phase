@@ -10,19 +10,19 @@ tags: [autonomy, agents, healthcare]
 
 We've been talking about this for quite a while — we keep saying "autonomous, autonomous, autonomous" — but what do we mean by autonomous, and how does it even work?
 
-The best thing that happened over the past three years was the launch of **ClawdBot (OpenClaw)**. Not because it's a nicer chatbot, or a more intelligent one, but because it worked **autonomously** — stitching over fifty tools, libraries, and platforms into one system. It made it feel magical.
+The best thing that happened over the past three years was the launch of **agents**. Not because they're a nicer chatbot, or a more intelligent one, but because they worked **autonomously** — stitching over fifty tools, libraries, and platforms into one system. It made it feel magical.
 
-The ClawdBot can go and read my Twitter, save my tone of voice into a simple markdown file, and schedule a post autonomously. It doesn't stop there — it can do this all over again, every time, every day.
+An agent can go and read my Twitter, save my tone of voice into a simple markdown file, and schedule a post autonomously. It doesn't stop there — it can do this all over again, every time, every day.
 
 > This is what we mean by autonomous: an agent that sits on the doctor's EHR, keeps a pulse and checks every few hours for any changes, then autonomously takes the next best action, the next best decision, without any human interaction.
 
 ## The hard truth
 
-Before talking about how we have to move to building autonomous agents as fast as we can, I want to acknowledge the **top three challenges** in the company today:
+Before talking about how we have to move to building autonomous agents as fast as we can, I want to acknowledge the **top three challenges** in healthcare today:
 
-1. **Integration speed and quality** — blocking revenue growth.
-2. **Audio capture stability** — inherited tech debt in Copilot.
-3. **Database and platform issues** — the scalability ceiling in Firebase.
+1. **Legacy systems are gatekeeping what agents can do** — and patching AI on top instead of building around it.
+2. **Hospitals are left lacking intelligence** — siloed, with systems that don't talk to each other.
+3. **Adoption slows down** — the speed of everything that follows drops with it.
 
 We're making progress. But for the next `4–6` weeks, we're taking this seriously. One hundred percent.
 
@@ -54,7 +54,7 @@ Building an enterprise is very hard. Not because you need to get things right, b
 
 We're extremely lucky to be in this position today as a healthcare AI player. We're in the **best position** because we don't have the huge number of customers that would make us too slow to move — and we're not too small either. We have customers who will literally try anything we tell them.
 
-This is the best time to build a `$20` billion company: the ClawdBot for healthcare.
+This is the best time to build a `$20` billion company: agents for healthcare.
 
 Our focus over the next few weeks will be on defining the **core functions that all our agents perform**, and on getting the team aligned on how agents safely collaborate and work autonomously for our customers.
 
