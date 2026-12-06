@@ -125,6 +125,15 @@ world      $9.8T      $98T</pre>
 <figcaption><span class="figure-label">Fig. 3</span> Market size at 10×. Today’s numbers are from CMS (US, 2024) and WHO (world, 2022).</figcaption>
 </figure>
 <p>So I don’t think this is a <code>$5</code> trillion opportunity. I think it could be <code>$50</code> trillion in the US alone, or <code>$100</code> trillion worldwide, depending on the assumptions we build together.</p>
+<h2 id="agentic-native">Agentic native</h2>
+<p>Every healthcare company says it’s an AI company now. I think there are really three kinds.</p>
+<ol>
+<li><strong>Legacy companies.</strong> They built their systems long before AI, and now they patch it on top.</li>
+<li><strong>AI native companies.</strong> Abridge, Ambience, Heidi. They were built six, seven, eight years ago, before agents existed.</li>
+<li><strong>Agentic native companies.</strong> Built after agents, around systems that act on their own.</li>
+</ol>
+<p>We’re very lucky to be born in the post-agentic era. We never had to bolt agents onto a product designed for something else. That’s why our architecture moves extremely fast, stays nimble, and can handle 10 times more change than theirs.</p>
+<p>The older players will say they can add agents too. Sure. That’s the same patching the legacy systems are doing with AI.</p>
 <h2 id="the-autonomous-position">The autonomous position</h2>
 <blockquote>
 <p>“If you guys can do this for healthcare, this can truly disrupt the entire healthcare industry.”</p>
