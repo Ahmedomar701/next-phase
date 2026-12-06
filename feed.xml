@@ -75,7 +75,7 @@ target             99.9999%     ≈ 32 s</pre>
 <figcaption><span class="figure-label">Fig. 1</span> Reliability target, expressed as permitted annual downtime.</figcaption>
 </figure>
 <p>That is a <code>500×</code> reduction in tolerated failure.<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup> This will be our <strong>highest priority in the company.</strong></p>
-<p>Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, <code>$20</code> billion of technology that still breaks on clinicians every month, but to build a <strong>revolutionary platform that clinicians can rely on completely.</strong></p>
+<p>Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, <code>$20</code> billion of technology that still breaks on clinicians every month, but to build a <strong>revolutionary platform that humans can rely on completely.</strong></p>
 <p>Yes, I mean it. <strong>One hundred percent uptime and stability.</strong></p>
 <p>Building an enterprise is very hard. Not because you need to get things right, but because you need multiple backups for everything — and on top of all that, you need the infrastructure to support it.</p>
 <h2 id="the-autonomous-position">The autonomous position</h2>
