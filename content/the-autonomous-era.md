@@ -42,6 +42,16 @@ We need to push as hard as we can. The goal isn't to look like a larger enterpri
 
 Yes, I mean it. **Minutes instead of months for time to diagnosis, and `99.999%` accuracy in diagnosis and clinical actions.**
 
+## What enables autonomy
+
+Autonomous systems need more than agents. Here is what I think has to change to enable them:
+
+- **Clinicians** will use different hardware than they use today.
+- **Patients** will start using new hardware of their own.
+- **Physical AI** is the shift behind both.
+
+We're already working on the hardware side. We signed a `$9M` deal with one of the top hardware companies in the world, so we can start investing in the autonomous part.
+
 ## What happens to the market
 
 Start with what we spend today.
