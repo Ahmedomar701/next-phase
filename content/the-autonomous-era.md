@@ -42,6 +42,37 @@ Over the long run, we need to push as hard as we can — not just to look like a
 
 Yes, I mean it. **Minutes instead of months for time to diagnosis, and `99.999%` accuracy in diagnosis and clinical actions.**
 
+## What happens to the market
+
+Today healthcare is about a `$1` trillion market. That number is priced for a world where systems wait for a human to move.
+
+Now make the systems autonomous. Four things change:
+
+- **Patient care.** People can easily diagnose, run labs, and manage their own health. No waiting room.
+- **Clinicians.** The paperwork goes to the agents. Clinicians get their time back for the cases that need a human.
+- **Health systems.** Data becomes interoperable. It flows back to the systems in a form they can use — and the systems take action on their own.
+- **Efficiency.** Every step costs less, so every step happens more often.
+
+Cheaper care doesn't shrink the market. It grows it, because the care that never happened starts happening.
+
+Here's the math, step by step. Every number is an assumption. Change them.
+
+```figure Market size under autonomy. Each multiplier is an assumption, not a forecast.
+step                                             assumption    market
+today                                                 —          $1T
+reach      care for everyone, not half the planet    × 2         $2T
+frequency  episodic care becomes continuous          × 10       $20T
+scope      prevention, labs, discovery, action       × 5       $100T
+price      autonomy makes each unit cheaper          ÷ 2        $50T
+```
+
+1. **Reach, `2×`.** About half the planet can't get the care it needs today. Autonomous systems don't need a clinic on every corner.
+2. **Frequency, `10×`.** Today you see a doctor a few times a year. An agent keeps a pulse every few hours.
+3. **Scope, `5×`.** Prevention, labs at home, drug discovery, actions the system takes on its own. Work nobody buys today because nobody can deliver it.
+4. **Price, `÷2`.** Autonomy makes every unit cheaper. Cut the price in half and you still land at `$50` trillion. Hold the price and it's `$100` trillion.
+
+This is not a `$1` trillion opportunity. It's `$50` trillion, maybe `$100` trillion, depending on the assumptions we build together.
+
 ## The autonomous position
 
 > "If you guys can do this for healthcare, this can truly disrupt the entire healthcare industry."
