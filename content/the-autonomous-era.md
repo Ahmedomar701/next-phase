@@ -42,7 +42,7 @@ That is a `500×` reduction in tolerated failure.[^nines] This will be our **hig
 
 Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, `$20` billion of technology that still breaks on clinicians every month, but to build a **revolutionary platform that humans can rely on completely.**
 
-Yes, I mean it. **One hundred percent uptime and stability.**
+Yes, I mean it. **Minutes instead of months for time to diagnosis, and `99.999%` accuracy in diagnosis and clinical actions.**
 
 Building an enterprise is very hard. Not because you need to get things right, but because you need multiple backups for everything — and on top of all that, you need the infrastructure to support it.
 
