@@ -28,7 +28,7 @@ We're making progress. But for the next `4–6` weeks, we're taking this serious
 
 ## Revolution, meaning enterprise-ready
 
-In order for us to move to the next phase, we're going to hyper-focus for the next four to six weeks on integration, and on moving the platform from where it is to where it has to be.
+In order for us to move to the next phase, we're committing for the long haul: to integrating deeply with the systems clinicians already use, and to moving the platform from where it is to where it has to be.
 
 ```figure Reliability target, expressed as permitted annual downtime.
                 availability    downtime / year
@@ -38,7 +38,7 @@ target             99.9999%     ≈ 32 s
 
 That is a `500×` reduction in tolerated failure.[^nines] This will be our **highest priority in the company.**
 
-In the next `6–8` weeks, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, `$20` billion of technology that still breaks on clinicians every month, but to build a **revolutionary platform that clinicians can rely on completely.**
+Over the long run, we need to push as hard as we can — not just to look like a larger enterprise company such as Athena or Cerner, `$20` billion of technology that still breaks on clinicians every month, but to build a **revolutionary platform that clinicians can rely on completely.**
 
 Yes, I mean it. **One hundred percent uptime and stability.**
 
