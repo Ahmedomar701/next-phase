@@ -1,5 +1,5 @@
 ---
-title: The Autonomous Era
+title: Healthcare Abundance Cannot Exist Without Autonomous Systems
 date: 2026-02-20
 abstract: >-
   We keep saying "autonomous" without saying what it means. Here is what I
