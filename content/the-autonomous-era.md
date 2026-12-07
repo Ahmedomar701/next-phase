@@ -117,7 +117,7 @@ The older players will say they can add agents too. Sure. That's the same patchi
 x: Less actionable | Actions
 y: Acts as a database only | Clinical knowledge
 origin: 43.5 51
-Sully | 92.5 87 | sully.png 12 | hero
+Sully | 93.5 88 | sully.png 8.5 | hero
 OpenEvidence | 10.6 94 | openevidence.png 15.5
 Doximity | 20 74
 Abridge | 54 79 | abridge.png 14
