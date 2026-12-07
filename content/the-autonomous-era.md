@@ -34,9 +34,9 @@ That's why we have to play a longer game.
 
 ## The long game
 
-The long game is integration: moving the platform from where it is to where it has to be.
+The long game is superintelligence. But superintelligence can't happen without integration.
 
-Everything we build today comes with data, and that data gives us three things.
+Integration is what moves the platform from where it is to where it has to be. Everything we integrate and build today comes with data, and that data gives us three things.
 
 1. We can capitalize on it.
 2. We can use it.
