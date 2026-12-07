@@ -55,6 +55,7 @@ Opening paragraph.
 | `abstract` | no       | Recommended; shown on index, in metadata, and in the feed    |
 | `tags`     | no       | Listed as "subjects" in the entry frontmatter block          |
 | `updated`  | no       | Renders a "revised" line                                     |
+| `image`    | no       | Link-preview picture, 1200×630, as a path under `public/`    |
 | `draft`    | no       | `true` hides the entry from the built site (visible in dev)  |
 
 Entry serials are assigned oldest-first, so `001` stays `001` forever.

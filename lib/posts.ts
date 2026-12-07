@@ -15,6 +15,8 @@ export type PostMeta = {
   updated?: string;
   abstract: string;
   tags: string[];
+  /** Site-relative path of the link-preview picture, e.g. /figures/x/share.png. */
+  image?: string;
   draft: boolean;
   words: number;
   minutes: number;
@@ -76,6 +78,7 @@ function loadAll(): Post[] {
       updated: data.updated ? toIsoDate(data.updated, slug) : undefined,
       abstract: String(data.abstract ?? '').trim(),
       tags: toTags(data.tags),
+      image: typeof data.image === 'string' && data.image.trim() ? data.image.trim() : undefined,
       draft: data.draft === true,
       words,
       minutes: Math.max(1, Math.round(words / site.wpm)),

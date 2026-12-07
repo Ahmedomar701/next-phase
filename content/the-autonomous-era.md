@@ -6,6 +6,7 @@ abstract: >-
   definition I am working from, the three things standing in the way, and what
   happens to the market once systems are autonomous.
 tags: [autonomy, agents, healthcare]
+image: /figures/positioning/share.png
 ---
 
 We've been talking about this for quite a while. We keep saying "autonomous, autonomous, autonomous", but what do we mean by autonomous, and how does it even work?

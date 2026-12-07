@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { bibtex } from '@/lib/cite';
 import { renderInlineMarkdown } from '@/lib/markdown';
 import { formatDate, formatSerial, getNeighbours, getPost, getPosts } from '@/lib/posts';
-import { site } from '@/lib/site';
+import { absoluteUrl, site } from '@/lib/site';
 
 type Params = { slug: string };
 
@@ -22,6 +22,10 @@ export async function generateMetadata({
   if (!post) return {};
 
   const description = post.abstract || site.description;
+  // 1200×630, the size link previews expect.
+  const images = post.image
+    ? [{ url: absoluteUrl(post.image), width: 1200, height: 630, alt: post.title }]
+    : undefined;
   return {
     title: post.title,
     description,
@@ -33,7 +37,11 @@ export async function generateMetadata({
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       tags: [...post.tags],
+      ...(images ? { images } : {}),
     },
+    ...(images
+      ? { twitter: { card: 'summary_large_image', title: post.title, description, images } }
+      : {}),
   };
 }
 
