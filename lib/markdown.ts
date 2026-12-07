@@ -199,7 +199,6 @@ function renderQuadrant(source: string): string {
     `<div class="quadrant" style="--ox:${origin[0]}%;--oy:${origin[1]}%">`,
     label('top', axes.y[1]),
     '<div class="quadrant-plot">',
-    '<span class="quadrant-zone"></span>',
     '<span class="quadrant-axis is-x"></span>',
     '<span class="quadrant-axis is-y"></span>',
     label('left', axes.x[0]),
