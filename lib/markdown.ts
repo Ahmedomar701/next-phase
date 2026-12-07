@@ -139,7 +139,7 @@ function renderBars(source: string): string {
 /**
  * ```quadrant Caption
  * x: Less actionable | Actions
- * y: Acts as a database only | Clinical knowledge
+ * y: Acts as a database | Clinical knowledge
  * origin: 43.5 51
  * Sully | 94.7 90 | sully.png 10 | hero
  * Epic  | 47 20
@@ -186,7 +186,7 @@ function renderQuadrant(source: string): string {
       );
     } else {
       marks.push(
-        `<span class="quadrant-mark is-text" style="${place}">${escapeHtml(name)}</span>`,
+        `<span class="quadrant-mark is-text${flag === 'ink' ? ' is-ink' : ''}" style="${place}">${escapeHtml(name)}</span>`,
       );
     }
   }

@@ -115,7 +115,7 @@ The older players will say they can add agents too. Sure. That's the same patchi
 
 ```quadrant Where healthcare AI sits today: how much clinical knowledge a product has, against how much it can act on its own.
 x: Less actionable | Actions
-y: Acts as a database only | Clinical knowledge
+y: Acts as a database | Clinical knowledge
 origin: 43.5 51
 Sully | 93.5 88 | sully.png 8.5 | hero
 OpenEvidence | 10.6 94 | openevidence.png 15.5
@@ -127,7 +127,9 @@ Heidi | 72.7 76.4 | heidi.png 9
 Hippocratic AI | 72.6 65.6 | hippocratic.png 10
 Assort Health | 77 56.5 | assort.png 11
 Commure | 89 62
-Epic | 49 20
+Epic | 50 24 | | ink
+athenahealth | 63 17 | | ink
+Cerner | 49 10 | | ink
 ```
 
 ## The autonomous position

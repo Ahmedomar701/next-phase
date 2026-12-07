@@ -819,12 +819,11 @@ hr {
 }
 
 .prose .quadrant-label {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: -0.005em;
   line-height: 1.3;
-  color: var(--muted);
+  color: var(--soft);
   white-space: nowrap;
 }
 
@@ -833,11 +832,6 @@ hr {
   align-self: flex-start;
   margin-left: var(--ox);
   transform: translateX(-50%);
-}
-
-.prose .quadrant-label.is-top,
-.prose .quadrant-label.is-right {
-  color: var(--ink);
 }
 
 .prose .quadrant-label.is-left,
@@ -886,6 +880,11 @@ hr {
   color: var(--muted);
   opacity: 0.8;
   white-space: nowrap;
+}
+
+.prose .quadrant-mark.is-text.is-ink {
+  color: var(--ink);
+  opacity: 1;
 }
 
 .prose .quadrant-mark.is-hero {
