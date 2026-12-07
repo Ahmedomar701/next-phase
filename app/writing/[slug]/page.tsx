@@ -32,6 +32,8 @@ export async function generateMetadata({
     alternates: { canonical: `/writing/${post.slug}/` },
     openGraph: {
       type: 'article',
+      url: absoluteUrl(`/writing/${post.slug}/`),
+      siteName: site.name,
       title: post.title,
       description,
       publishedTime: post.date,
