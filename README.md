@@ -51,6 +51,7 @@ Opening paragraph.
 | Field      | Required | Notes                                                        |
 | ---------- | -------- | ------------------------------------------------------------ |
 | `title`    | yes      | Page title and index entry                                   |
+| `subtitle` | no       | A second line under the title on the entry page              |
 | `date`     | yes      | `YYYY-MM-DD`; sets order and the entry serial                |
 | `abstract` | no       | Recommended; shown on index, in metadata, and in the feed    |
 | `tags`     | no       | Listed as "subjects" in the entry frontmatter block          |

@@ -60,6 +60,7 @@ export default async function WritingPage({ params }: { params: Promise<Params> 
           Entry {formatSerial(post.serial)} · {post.date}
         </p>
         <h1 className="article-title">{post.title}</h1>
+        {post.subtitle && <p className="article-subtitle">{post.subtitle}</p>}
 
         {post.abstract && (
           <div className="article-abstract">

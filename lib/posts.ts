@@ -10,6 +10,8 @@ export type PostMeta = {
   /** Filename without extension; also the URL segment. */
   slug: string;
   title: string;
+  /** Optional second line under the title on the entry page. */
+  subtitle?: string;
   /** ISO date, YYYY-MM-DD. */
   date: string;
   updated?: string;
@@ -74,6 +76,8 @@ function loadAll(): Post[] {
     return {
       slug,
       title: String(data.title ?? slug).trim(),
+      subtitle:
+        typeof data.subtitle === 'string' && data.subtitle.trim() ? data.subtitle.trim() : undefined,
       date: toIsoDate(data.date, slug),
       updated: data.updated ? toIsoDate(data.updated, slug) : undefined,
       abstract: String(data.abstract ?? '').trim(),
