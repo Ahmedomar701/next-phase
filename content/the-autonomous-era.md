@@ -1,5 +1,5 @@
 ---
-title: Healthcare Abundance Cannot Exist Without Autonomous Systems
+title: Healthcare abundance cannot exist without autonomous systems
 date: 2026-02-20
 abstract: >-
   We keep saying "autonomous" without saying what it means. Here is what I
