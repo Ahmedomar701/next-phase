@@ -36,11 +36,9 @@ That's why we have to play a longer game.
 
 The long game is superintelligence. But superintelligence can't happen without integration.
 
-Integration is what moves the platform from where it is to where it has to be. Everything we integrate and build today comes with data, and that data gives us three things.
+Everything we've built so far was designed around operational efficiency. That's what lets us capitalize today, and it gives us all the data that comes with clinical operations.
 
-1. We can capitalize on it.
-2. We can use it.
-3. Once we know the patterns, we can do a lot more: the best drug, the best diagnosis, and the best information for each and every patient on the planet.
+With that data we can identify patterns. And once we know the patterns, we can do a lot more than an operationally efficient agent: the best drug, the best diagnosis, and the best information for each and every patient on the planet.
 
 Integrated systems understand the patterns. I think those patterns will revolutionize drug discovery, patient diagnosis, and the prediction models that could end today's healthcare struggles.
 
