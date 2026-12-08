@@ -76,13 +76,13 @@ origin: 43.5 51
 Sully | 93.5 88 | sully.png 8.5 | hero
 OpenEvidence | 10.6 94 | openevidence.png 15.5
 Doximity | 20 74
-Abridge | 54 79 | abridge.png 14
-Microsoft Dragon | 56.5 60.5
-Ambience | 61 69 | ambience.png 9.5
-Heidi | 72.7 76.4 | heidi.png 9
-Hippocratic AI | 72.6 65.6 | hippocratic.png 10
-Assort Health | 77 56.5 | assort.png 11
-Commure | 89 62
+Abridge | 34 67 | abridge.png 14
+Microsoft Dragon | 33 35.5
+Ambience | 36.5 58 | ambience.png 9.5
+Heidi | 52 67 | heidi.png 9
+Hippocratic AI | 52.5 58 | hippocratic.png 10
+Assort Health | 53 44.5 | assort.png 11
+Commure | 51.5 36.5
 Epic | 50 24 | | ink
 athenahealth | 63 17 | | ink
 Cerner | 49 10 | | ink
